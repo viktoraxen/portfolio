@@ -68,6 +68,7 @@
   --color-background: var(--mantle);
   --color-foreground: var(--text);
   --color-card: var(--base);
+  --color-crust: var(--crust);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
