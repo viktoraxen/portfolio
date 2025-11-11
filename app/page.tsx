@@ -1,8 +1,7 @@
 import Image from "next/image";
 
-const Home = () => {
-  <main>
-  </main>
-}
+const Home = () => (
+  <h1 className="text-accent">hello</h1>
+)
 
 export default Home;
